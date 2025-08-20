@@ -18,11 +18,13 @@ while True:
     elif choice =='5' or choice=='division':
         a=float(input("Enter first number"))
         b=float(input("Enter second number"))
-        print("Addition =",a/b)   
+        if b!=0:
+            print("divison =",a/b)   
     elif choice =='5' or choice==' floor division':
         a=float(input("Enter first number"))
         b=float(input("Enter second number"))
-        print("Addition =",a//b)    
+        if b!=0:
+            print("floor division =",a//b)    
     else:
         print("invalid input")
         print("Loop is terminating")
